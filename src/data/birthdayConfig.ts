@@ -41,7 +41,7 @@ export const BIRTHDAY_CONFIG = {
   invitation: {
     eyebrow: 'For someone special · 21 Dec 2026',
     line1: 'Hey Kanishka...',
-    line2: 'I prepared a little surprise for you.',
+    line2: 'I have prepared a little surprise for you.',
     line3: 'Are you ready to enter your little world?',
     buttonLabel: 'Open Your Surprise ♡',
     revealNote: 'A little birthday universe, wrapped with care — just for you.',
